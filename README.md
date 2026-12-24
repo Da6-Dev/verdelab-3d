@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="cover.png" alt="verdelab-3d cover" width="100%" />
+</p>
+
 # 🍃 VerdeLab 3D | Experiência Digital Interativa
 
 > Landing page conceitual em 3D para a marca fictícia de bebidas botânicas **VerdeLab**, demonstrando interatividade WebGL em tempo real com React Three Fiber.
