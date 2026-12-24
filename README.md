@@ -1,15 +1,20 @@
-<p align="center">
-  <img src="cover.png" alt="verdelab-3d cover" width="100%" />
-</p>
+<div align="center">
+  <img src="cover.png" alt="VerdeLab 3D Cover" width="100%" />
 
-# 🍃 VerdeLab 3D | Experiência Digital Interativa
+  <h1>🍃 VerdeLab 3D | Experiência Digital Interativa</h1>
+  <p><b>Landing page conceitual em 3D para a marca fictícia de bebidas botânicas VerdeLab, demonstrando interatividade WebGL em tempo real com React Three Fiber.</b></p>
 
-> Landing page conceitual em 3D para a marca fictícia de bebidas botânicas **VerdeLab**, demonstrando interatividade WebGL em tempo real com React Three Fiber.
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
+  <p>
+    <a href="https://da6-dev.github.io/verdelab-3d/" target="_blank">
+      <img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" />
+    </a>
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+    <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+    <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License" />
+  </p>
+</div>
 
 ---
 
@@ -60,8 +65,8 @@ src/
 
 ## 📝 Licença
 
-Este projeto é um conceito de portfólio sob licença MIT.
+Este projeto é um conceito de portfólio sob a licença [MIT](LICENSE).
 
 ---
 
-Desenvolvido por **Davi Passos** — [LinkedIn](https://www.linkedin.com/in/davipsss/) | [GitHub](https://github.com/Da6-Dev)
+Desenvolvido por **Davi Passos** — [LinkedIn](https://www.linkedin.com/in/davipsss/) | [GitHub](https://github.com/Da6-Dev) | [Demo ao vivo](https://da6-dev.github.io/verdelab-3d/)
