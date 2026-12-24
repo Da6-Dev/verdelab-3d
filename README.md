@@ -13,10 +13,22 @@
     <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
     <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
     <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License" />
+    <a href="https://github.com/Da6-Dev/verdelab-3d/actions/workflows/deploy.yml"><img src="https://github.com/Da6-Dev/verdelab-3d/actions/workflows/deploy.yml/badge.svg" alt="Deploy" /></a>
   </p>
+  <p><a href="README.en.md">🇺🇸 Read in English</a></p>
 </div>
 
 ---
+
+## 🏗️ Pipeline de Renderização 3D
+
+```mermaid
+flowchart LR
+  CV["HTML5 Canvas 2D"] --> TX["THREE.CanvasTexture"]
+  TX --> M["SodaCan.jsx"]
+  M --> R3F["React Three Fiber"]
+  R3F --> UI["React + Tailwind SPA"]
+```
 
 ## 🚀 Sobre o Projeto
 
