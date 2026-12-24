@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="cover.png" alt="VerdeLab 3D Cover" width="100%" />
+  <img src="cover.png?v=2" alt="VerdeLab 3D Cover" width="100%" />
 
   <h1>🍃 VerdeLab 3D | Experiência Digital Interativa</h1>
   <p><b>Landing page conceitual em 3D para a marca fictícia de bebidas botânicas VerdeLab, demonstrando interatividade WebGL em tempo real com React Three Fiber.</b></p>
